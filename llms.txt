@@ -1,0 +1,9 @@
+# Biblioteca audiovisual para agentes
+
+> Catálogo de ferramentas externas e skills próprias; não é instalador.
+
+- [Protocolo](AGENTS.md)
+- [Catálogo estruturado](catalog.json)
+- [Curadoria humana](README.md)
+- [Direção audiovisual](skills/video-director/SKILL.md)
+- [Diagnóstico de ambiente](skills/environment-doctor/SKILL.md)
