@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "entrypoint": "AGENTS.md",
+  "tools": [
+    {
+      "id": "ffmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "capabilities": [
+        "editing",
+        "transitions",
+        "render"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "capabilities": [
+        "motion",
+        "text",
+        "transitions"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "capabilities": [
+        "motion",
+        "text"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "whisperx",
+      "url": "https://github.com/m-bain/whisperX",
+      "capabilities": [
+        "transcription",
+        "alignment"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "whisper-cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "capabilities": [
+        "transcription",
+        "cpu"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "capabilities": [
+        "transcription"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "openshorts",
+      "url": "https://github.com/mutonby/openshorts",
+      "capabilities": [
+        "shorts"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "openmontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "capabilities": [
+        "orchestration"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "openstoryline",
+      "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+      "capabilities": [
+        "editing",
+        "orchestration"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "moviepy",
+      "url": "https://github.com/Zulko/moviepy",
+      "capabilities": [
+        "editing"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "scenedetect",
+      "url": "https://github.com/Breakthrough/PySceneDetect",
+      "capabilities": [
+        "scene-detection"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "libass",
+      "url": "https://github.com/libass/libass",
+      "capabilities": [
+        "captions"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "capabilities": [
+        "cuts"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "capabilities": [
+        "motion"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "blender",
+      "url": "https://github.com/blender/blender",
+      "capabilities": [
+        "3d"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "subtitle-edit",
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "capabilities": [
+        "captions"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "opencv",
+      "url": "https://github.com/opencv/opencv",
+      "capabilities": [
+        "vision"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "audacity",
+      "url": "https://github.com/audacity/audacity",
+      "capabilities": [
+        "audio"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "losslesscut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "capabilities": [
+        "cuts"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    },
+    {
+      "id": "kdenlive",
+      "url": "https://github.com/KDE/kdenlive",
+      "capabilities": [
+        "editing"
+      ],
+      "verification": "candidate",
+      "installation_tested": false,
+      "license": null,
+      "requirements": null
+    }
+  ],
+  "skills": [
+    "skills/video-director/SKILL.md",
+    "skills/environment-doctor/SKILL.md"
+  ]
+}
