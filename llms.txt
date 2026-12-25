@@ -1,9 +1,27 @@
 # Biblioteca audiovisual para agentes
 
-> Catálogo de ferramentas externas e skills próprias; não é instalador.
-
 - [Protocolo](AGENTS.md)
-- [Catálogo estruturado](catalog.json)
+- [Catálogo](catalog.json)
 - [Curadoria humana](README.md)
-- [Direção audiovisual](skills/video-director/SKILL.md)
-- [Diagnóstico de ambiente](skills/environment-doctor/SKILL.md)
+- [Harnesses](docs/HARNESSES.md)
+- [Instalação segura](docs/INSTALL.md)
+- [Testes](docs/TESTING.md)
+- [Workflow completo](workflows/video-completo.md)
+- [Shorts](workflows/shorts.md)
+- [Desenvolvimento](workflows/development.md)
+- [video-director](skills/video-director/SKILL.md): Planejar e coordenar produção audiovisual com cortes, transições, texto e legendas.
+- [environment-doctor](skills/environment-doctor/SKILL.md): Diagnosticar sistema, CPU, GPU, memória e dependências antes de editar vídeos.
+- [tool-installer](skills/tool-installer/SKILL.md): Planejar instalação segura e reversível de CLI, bibliotecas e modelos de vídeo.
+- [script-writer](skills/script-writer/SKILL.md): Criar roteiro audiovisual original, narrável e verificável.
+- [storyboard-designer](skills/storyboard-designer/SKILL.md): Planejar cenas, enquadramentos, continuidade e recursos visuais.
+- [video-editor](skills/video-editor/SKILL.md): Montar vídeo com cortes, trim, reenquadramento e organização da timeline.
+- [transition-designer](skills/transition-designer/SKILL.md): Criar e validar fade, slide, wipe, zoom e outras transições de vídeo.
+- [text-effects](skills/text-effects/SKILL.md): Criar tipografia cinética, títulos, lower thirds e efeitos de texto legíveis.
+- [motion-graphics](skills/motion-graphics/SKILL.md): Produzir animações gráficas em código e composições reutilizáveis.
+- [audio-engineer](skills/audio-engineer/SKILL.md): Editar voz e áudio, normalizar volume e mixar mídia autorizada.
+- [speech-to-text](skills/speech-to-text/SKILL.md): Transcrever áudio autorizado com timestamps e revisar português.
+- [caption-designer](skills/caption-designer/SKILL.md): Criar legendas SRT/ASS, sincronizar e aplicar estilos de texto.
+- [color-grading](skills/color-grading/SKILL.md): Corrigir exposição, contraste e cor com consistência entre cenas.
+- [shorts-editor](skills/shorts-editor/SKILL.md): Transformar gravações próprias em shorts verticais com legendas e cortes.
+- [render-engineer](skills/render-engineer/SKILL.md): Exportar vídeo com parâmetros explícitos e verificar codecs/duração.
+- [quality-control](skills/quality-control/SKILL.md): Validar vídeo, áudio, transições, legendas e entregáveis com evidências.

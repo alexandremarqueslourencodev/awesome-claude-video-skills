@@ -119,3 +119,14 @@ Fonte: [OpenShorts](https://github.com/mutonby/openshorts) (MIT).
 ## Contribuição
 
 Adicione recursos de vídeo com URL upstream, categoria, finalidade, tipo (skill/framework/CLI), licença consultada e requisitos ou limitações relevantes. Prefira links oficiais e não duplique entradas. Não inclua chaves, arquivos pessoais ou recursos de mídia sem autorização.
+
+## Biblioteca operacional v2 para agentes
+
+- [AGENTS.md](AGENTS.md) — ponto de entrada universal.
+- [Catálogo JSON](catalog.json) — 36 ferramentas verificadas por metadados do GitHub; 16 skills próprias.
+- [Skills](skills/) e [.agents/skills](.agents/skills/) — instruções canônicas e espelhos.
+- [Adaptadores de harnesses](docs/HARNESSES.md) e [instalação segura](docs/INSTALL.md).
+- [Workflow completo](workflows/video-completo.md), [shorts](workflows/shorts.md), [desenvolvimento](workflows/development.md).
+- [Testes e compatibilidade](docs/TESTING.md).
+
+Execute na raiz: python3 scripts/toolkit.py validate; python3 scripts/toolkit.py doctor; python3 scripts/toolkit.py plan examples/four-scenes.json. O smoke test usa FFmpeg já instalado e mídia sintética, sem APIs. Nenhuma instalação automática.

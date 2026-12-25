@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "format": {
+    "width": 320,
+    "height": 180,
+    "fps": 24
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "duration": 2
+    },
+    {
+      "id": "context",
+      "duration": 2
+    },
+    {
+      "id": "detail",
+      "duration": 2
+    },
+    {
+      "id": "closing",
+      "duration": 2
+    }
+  ],
+  "transitions": [
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideleft",
+      "duration": 0.5
+    },
+    {
+      "type": "wipeup",
+      "duration": 0.5
+    }
+  ],
+  "captions": "SRT separately plus optional burn-in"
+}

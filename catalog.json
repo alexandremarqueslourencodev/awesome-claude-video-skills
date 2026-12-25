@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "entrypoint": "AGENTS.md",
   "tools": [
     {
@@ -10,10 +10,25 @@
         "transitions",
         "render"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
       "license": null,
-      "requirements": null
+      "requirements": "binários ffmpeg e ffprobe; filtros e codecs dependem do build",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "language": "C",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review",
+      "execution_test": {
+        "status": "pass",
+        "platform": "Linux x86_64",
+        "version": "7.1.6",
+        "scope": "synthetic smoke: 3 transitions, animated text, SRT burn-in, AAC silent stream, ffprobe and decode",
+        "date": "2026-12-25"
+      }
     },
     {
       "id": "remotion",
@@ -23,10 +38,18 @@
         "text",
         "transitions"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
       "license": null,
-      "requirements": null
+      "requirements": "Node e navegador conforme release; fontes e licença",
+      "description": "🎥      Make videos programmatically with React",
+      "language": "TypeScript",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "framework",
+      "cost": "licença própria; consultar condições de uso comercial",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "hyperframes",
@@ -35,10 +58,18 @@
         "motion",
         "text"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "Apache-2.0",
+      "requirements": "Node/navegador conforme documentação da release",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "framework",
+      "cost": "código Apache-2.0; serviços e recursos externos podem custar",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "whisperx",
@@ -47,10 +78,18 @@
         "transcription",
         "alignment"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "BSD-2-Clause",
+      "requirements": "Python, PyTorch e modelos; diarização opcional",
+      "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "modelos e diarização podem exigir recursos ou token autorizado",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "whisper-cpp",
@@ -59,10 +98,18 @@
         "transcription",
         "cpu"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "binário/compilador compatível e modelo local autorizado",
+      "description": "Port of OpenAI's Whisper model in C/C++",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "faster-whisper",
@@ -70,10 +117,18 @@
       "capabilities": [
         "transcription"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "Python, CTranslate2 e modelo; CUDA opcional conforme versão",
+      "description": "Faster Whisper transcription with CTranslate2",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "openshorts",
@@ -81,10 +136,18 @@
       "capabilities": [
         "shorts"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "self-host e serviço opcional; custos de infraestrutura",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "openmontage",
@@ -92,10 +155,18 @@
       "capabilities": [
         "orchestration"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "AGPL-3.0",
+      "requirements": "consulte dependências e provedores no README da versão",
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "código AGPL-3.0; provedores e infraestrutura podem custar",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "openstoryline",
@@ -104,10 +175,18 @@
         "editing",
         "orchestration"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "Apache-2.0",
+      "requirements": "consulte dependências de Python e configuração de modelos",
+      "description": "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling.",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "código Apache-2.0; verificar configuração de LLM e serviços",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "moviepy",
@@ -115,10 +194,18 @@
       "capabilities": [
         "editing"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Video editing with Python",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "scenedetect",
@@ -126,10 +213,18 @@
       "capabilities": [
         "scene-detection"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "BSD-3-Clause",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library.",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "libass",
@@ -137,10 +232,18 @@
       "capabilities": [
         "captions"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "ISC",
+      "requirements": "build FFmpeg com filtro subtitles para integração",
+      "description": "libass is a portable subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha) subtitle format.",
+      "language": "C",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "auto-editor",
@@ -148,10 +251,18 @@
       "capabilities": [
         "cuts"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "Unlicense",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Effort free video editing!",
+      "language": "Nim",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "manim",
@@ -159,10 +270,18 @@
       "capabilities": [
         "motion"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "A community-maintained Python framework for creating mathematical animations. ",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "blender",
@@ -170,10 +289,18 @@
       "capabilities": [
         "3d"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
       "license": null,
-      "requirements": null
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Official mirror of Blender",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "subtitle-edit",
@@ -181,10 +308,18 @@
       "capabilities": [
         "captions"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "the subtitle editor :)",
+      "language": "C#",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "opencv",
@@ -192,10 +327,18 @@
       "capabilities": [
         "vision"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "Apache-2.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Open Source Computer Vision Library",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "5.x",
+      "mode": "library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "audacity",
@@ -203,10 +346,18 @@
       "capabilities": [
         "audio"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
       "license": null,
-      "requirements": null
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Audio Editor                                     ",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "losslesscut",
@@ -214,10 +365,18 @@
       "capabilities": [
         "cuts"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
       "installation_tested": false,
-      "license": null,
-      "requirements": null
+      "license": "GPL-2.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "The swiss army knife of lossless video/audio editing",
+      "language": "TypeScript",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     },
     {
       "id": "kdenlive",
@@ -225,14 +384,353 @@
       "capabilities": [
         "editing"
       ],
-      "verification": "candidate",
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "GPL-3.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Free and open source video editor, based on MLT Framework and KDE Frameworks",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "whisper",
+      "url": "https://github.com/openai/whisper",
+      "capabilities": [
+        "transcription"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Python, FFmpeg e modelo local",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "remotion-skills",
+      "url": "https://github.com/remotion-dev/claude-code-plugin",
+      "capabilities": [
+        "skills",
+        "motion",
+        "captions"
+      ],
+      "verification": "github-metadata-verified",
       "installation_tested": false,
       "license": null,
-      "requirements": null
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Remotion Agent Skills for Claude Code",
+      "language": null,
+      "archived": false,
+      "default_branch": "main",
+      "mode": "skills",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "hyperframes-skills",
+      "url": "https://github.com/heygen-com/hyperframes-community-skills",
+      "capabilities": [
+        "skills",
+        "motion"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "Apache-2.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Community-maintained skills for specialized HyperFrames workflows.",
+      "language": "JavaScript",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "skills",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "aegisub",
+      "url": "https://github.com/Aegisub/Aegisub",
+      "capabilities": [
+        "captions"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": null,
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Cross-platform advanced subtitle editor",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "shotcut",
+      "url": "https://github.com/mltframework/shotcut",
+      "capabilities": [
+        "editing"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "GPL-3.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "cross-platform (Qt), open-source (GPLv3) video editor",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "gui",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "mlt",
+      "url": "https://github.com/mltframework/mlt",
+      "capabilities": [
+        "editing",
+        "render"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "LGPL-2.1",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "MLT Multimedia Framework",
+      "language": "C",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "mediapipe",
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "capabilities": [
+        "vision",
+        "tracking"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "Apache-2.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "audiowaveform",
+      "url": "https://github.com/bbc/audiowaveform",
+      "capabilities": [
+        "audio",
+        "waveform"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "GPL-3.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "C++ program to generate waveform data and render waveform images from audio files",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "ffmpeg-quality-metrics",
+      "url": "https://github.com/slhck/ffmpeg-quality-metrics",
+      "capabilities": [
+        "quality"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Calculate quality metrics with FFmpeg (SSIM, PSNR, VMAF, VIF)",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "lottie-web",
+      "url": "https://github.com/airbnb/lottie-web",
+      "capabilities": [
+        "motion",
+        "text"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+      "language": "JavaScript",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "framework",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "gsap",
+      "url": "https://github.com/greensock/GSAP",
+      "capabilities": [
+        "motion",
+        "text",
+        "transitions"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": null,
+      "requirements": "JavaScript e ambiente de execução",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "language": "JavaScript",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "framework",
+      "cost": "consulte licença e termos atuais",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "video2x",
+      "url": "https://github.com/k4yt3x/video2x",
+      "capabilities": [
+        "upscale",
+        "interpolation"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "AGPL-3.0",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "stable-ts",
+      "url": "https://github.com/jianfch/stable-ts",
+      "capabilities": [
+        "transcription",
+        "alignment"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Python e Whisper; projeto arquivado",
+      "description": "Transcription, forced alignment, and audio indexing with OpenAI's Whisper",
+      "language": "Python",
+      "archived": true,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "historical-only"
+    },
+    {
+      "id": "demucs",
+      "url": "https://github.com/facebookresearch/demucs",
+      "capabilities": [
+        "audio",
+        "separation"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Python/PyTorch e pesos; projeto arquivado",
+      "description": "Code for the paper Hybrid Spectrogram and Waveform Source Separation",
+      "language": "Python",
+      "archived": true,
+      "default_branch": "main",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "historical-only"
+    },
+    {
+      "id": "real-esrgan",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "capabilities": [
+        "upscale"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "BSD-3-Clause",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
+      "language": "Python",
+      "archived": false,
+      "default_branch": "master",
+      "mode": "cli-or-library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
+    },
+    {
+      "id": "onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "capabilities": [
+        "inference"
+      ],
+      "verification": "github-metadata-verified",
+      "installation_tested": false,
+      "license": "MIT",
+      "requirements": "Consultar README e release oficiais antes de instalar; não validado em hardware local.",
+      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "language": "C++",
+      "archived": false,
+      "default_branch": "main",
+      "mode": "library",
+      "cost": "Código disponível; verificar licença, modelos, serviços e custos de execução.",
+      "source_verified_at": "2026-12-25",
+      "selection": "candidate-for-environment-review"
     }
   ],
   "skills": [
     "skills/video-director/SKILL.md",
-    "skills/environment-doctor/SKILL.md"
-  ]
+    "skills/environment-doctor/SKILL.md",
+    "skills/tool-installer/SKILL.md",
+    "skills/script-writer/SKILL.md",
+    "skills/storyboard-designer/SKILL.md",
+    "skills/video-editor/SKILL.md",
+    "skills/transition-designer/SKILL.md",
+    "skills/text-effects/SKILL.md",
+    "skills/motion-graphics/SKILL.md",
+    "skills/audio-engineer/SKILL.md",
+    "skills/speech-to-text/SKILL.md",
+    "skills/caption-designer/SKILL.md",
+    "skills/color-grading/SKILL.md",
+    "skills/shorts-editor/SKILL.md",
+    "skills/render-engineer/SKILL.md",
+    "skills/quality-control/SKILL.md"
+  ],
+  "description": "Inventário de referências verificadas por metadados, não instalação garantida."
 }

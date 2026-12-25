@@ -1,6 +1,20 @@
 ---
 name: video-director
-description: Planejar e validar edição audiovisual com cortes, transições, texto animado e legendas sincronizadas.
+description: Planejar e coordenar produção audiovisual com cortes, transições, texto e legendas.
 ---
 
-Leia ../../AGENTS.md e ../../catalog.json. Identifique entradas, formato e duração. Crie uma timeline com quatro cenas e três transições quando solicitado: fade, slide e zoom são exemplos, não requisitos universais. Registre início, fim, duração, sobreposição, texto, áudio e legenda de cada cena. Escolha uma engine compatível; confira documentação da versão instalada. Transcreva com timestamps, revise texto e sincronismo, exporte SRT e opcionalmente ASS. Renderize amostra curta, depois arquivo final. Valide com ffprobe e revisão visual e auditiva. Preserve originais e peça aprovação para instalações e custos.
+# video-director
+
+Leia AGENTS.md e catalog.json na raiz da biblioteca. Se copiada para outro projeto, use a cópia da biblioteca como referência; não presuma que o catálogo esteja nesse projeto.
+
+## Procedimento
+
+Receba briefing, mídia autorizada e restrições. Defina formato, duração, tom, orçamento e critérios de aceite. Decomponha em roteiro, storyboard, montagem, áudio, transcrição, legendas, render e QA. Use examples/four-scenes.json como contrato de timeline; quatro cenas e três transições são exemplo. Solicite diagnóstico antes de instalar; escolha uma única engine primária. Salve edit-plan.json e decisões. Renderize amostra, revise antes do final; entregue vídeo, SRT/ASS e relatório.
+
+## Ferramentas
+
+Filtre o catálogo pelas capacidades: editing, transitions, motion, captions, render. Confirme versões, disponibilidade e licença antes de usar.
+
+## Critérios de aceite
+
+Registre entradas autorizadas, escolhas, versões, arquivos produzidos, testes efetuados e bloqueios. Não afirme execução que não ocorreu.

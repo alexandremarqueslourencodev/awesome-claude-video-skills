@@ -1,6 +1,20 @@
 ---
 name: environment-doctor
-description: Diagnosticar ambiente audiovisual e planejar instalação compatível antes de executar ferramentas.
+description: Diagnosticar sistema, CPU, GPU, memória e dependências antes de editar vídeos.
 ---
 
-Leia ../../AGENTS.md. Detecte SO e arquitetura, memória, GPU e espaço. Verifique git, ffmpeg, ffprobe, python e node com comandos de versão disponíveis no sistema. Consulte documentação oficial e requisitos de cada ferramenta. Registre versão proposta, dependências, licença, custo, origem e comando. Peça aprovação antes de instalar. Use ambiente virtual ou dependências locais ao projeto; não altere sistema global automaticamente. Teste com mídia sintética ou autorizada. Em falha, registre stderr, código de saída e versão; corrija uma variável por vez. Não declare compatibilidade sem teste.
+# environment-doctor
+
+Leia AGENTS.md e catalog.json na raiz da biblioteca. Se copiada para outro projeto, use a cópia da biblioteca como referência; não presuma que o catálogo esteja nesse projeto.
+
+## Procedimento
+
+Execute python scripts/toolkit.py doctor (ou python3). Registre versão e disponibilidade, não credenciais. Compare arquitetura/versão de OS com documentação da release, inclusive Intel antigo. Verifique espaço livre, codecs, fontes, filtros e limites. Não recomende GPU inexistente. Diferencie presente, ausente, incompatível e não testado. Saída: environment.json e lista de bloqueios.
+
+## Ferramentas
+
+Filtre o catálogo pelas capacidades: render, transcription. Confirme versões, disponibilidade e licença antes de usar.
+
+## Critérios de aceite
+
+Registre entradas autorizadas, escolhas, versões, arquivos produzidos, testes efetuados e bloqueios. Não afirme execução que não ocorreu.

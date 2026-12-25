@@ -1,0 +1,3 @@
+# Desenvolvimento de sistemas e vídeo
+
+Para aplicações que integram vídeo: consulte o catálogo público https://github.com/alexandremarqueslourencodev/awesome-ai-dev-links. Defina PRD, requisitos, API e modelo de dados. Escolha frontend HTML/CSS/JS ou React e backend conforme projeto. Separe processamento em jobs isolados, valide uploads, caminhos, MIME/tamanho, trate erros e não execute entrada como shell. Use fila, armazenamento local/privado e credenciais por variáveis de ambiente. Teste unitário, integração e render curto; só publique mediante autorização. Não crie cópias exatas de interfaces proprietárias.

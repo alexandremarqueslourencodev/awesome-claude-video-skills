@@ -14,3 +14,9 @@ Leia README.md e catalog.json (quando disponível). Este repositório é uma cur
 
 ## Portabilidade
 Use o padrão https://agentskills.io/ para skills próprias. AGENTS.md é o ponto de entrada manual para qualquer harness com acesso ao repositório. A descoberta automática e execução dependem do cliente, permissões e ambiente. Não presuma suporte de um modelo isolado a terminal ou arquivos.
+
+## Início rápido v2
+- Leia docs/HARNESSES.md, docs/INSTALL.md, catalog.json e workflows/video-completo.md.
+- Execute python3 scripts/toolkit.py validate, doctor e plan examples/four-scenes.json. Smoke apenas quando FFmpeg já estiver disponível.
+- As skills canônicas estão em skills/ e têm espelhos em .agents/skills. Escolha apenas as necessárias. Consulte workflows/development.md para projetos de software.
+- Catálogo registra verificação de metadados e não autoriza instalação ou uso de serviços. Não use projetos arquivados como primeira opção.
