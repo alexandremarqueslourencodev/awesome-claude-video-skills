@@ -4,6 +4,15 @@ Curadoria em português de **skills para agentes de código**, frameworks e ferr
 
 > Para Claude Code, Codex e outros agentes compatíveis com skills. Verifique o suporte específico de cada agente antes de instalar. Este projeto cataloga recursos externos; não é afiliado a seus mantenedores.
 
+## Destaque principal — OpenMontage
+
+**[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** — prioridade para produção audiovisual completa com agentes de IA: roteiro, animação, narração, montagem e renderização. Código aberto AGPL-3.0; provedores e infraestrutura podem gerar custos.
+
+- Use como candidato principal para orquestração de vídeos completos; mantenha FFmpeg, Remotion e HyperFrames como alternativas conforme o ambiente.
+- Consulte a documentação upstream, confirme requisitos, versões e provedores gratuitos antes de instalar.
+- Execute diagnóstico e render curto antes de processar mídia real. A instalação do OpenMontage ainda não foi testada nesta biblioteca.
+- Integração: [catálogo](catalog.json), [workflow completo](workflows/video-completo.md) e [protocolo de agentes](AGENTS.md).
+
 ## Navegação
 
 - [Escolha sua stack](#escolha-sua-stack)
@@ -17,6 +26,7 @@ Curadoria em português de **skills para agentes de código**, frameworks e ferr
 
 | Objetivo | Stack inicial | Tecnologias |
 | --- | --- | --- |
+| Produção audiovisual completa com agentes | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Python, orquestração |
 | Vídeos a partir de HTML | [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML, CSS, JavaScript |
 | Motion graphics parametrizáveis | [Remotion](https://github.com/remotion-dev/remotion) | React, TypeScript |
 | Shorts a partir de gravações | [OpenShorts](https://github.com/mutonby/openshorts) | Automação, transcrição, reenquadramento |
